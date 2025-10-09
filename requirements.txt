@@ -1,0 +1,12 @@
+# --- Core ML Frameworks ---
+tensorflow==2.16.2           # ✅ Stable version compatible with NumPy 1.x
+torch==2.4.1                 # Latest stable version available
+
+# --- Compatibility Fixes ---
+numpy==1.26.4                # ✅ Explicitly <2.0 to avoid TensorFlow breakage
+
+# --- Plotting ---
+matplotlib==3.10.5
+
+# --- Optional (but commonly used) ---
+scipy==1.11.4
